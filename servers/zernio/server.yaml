@@ -16,7 +16,7 @@ about:
   icon: https://www.google.com/s2/favicons?domain=zernio.com&sz=64
 remote:
   transport_type: streamable-http
-  url: https://mcp.zernio.com/mcp
+  url: https://mcp.zernio.com/v2/mcp
 oauth:
   - provider: zernio
     secret: zernio.personal_access_token
